@@ -71,7 +71,7 @@ cc_library_shared {
 
 cc_defaults {
     name: "libgui_shim_defaults",
-    header_libs: ["libgui_headers"],
+    header_libs: ["libgui_headers", "libui_headers", "libnativewindow_headers"],
     shared_libs: ["libutils"],
     srcs: [
         "libgui/GraphicBufferProducer.cpp",
